@@ -4,8 +4,8 @@ import org.junit.Assert.assertEquals
 import org.junit.Test
 
 class CalculatorTest {
-    @Test
-    fun add_returnsSum() {
-        assertEquals(6, add(2, 2))
-    }
+    private val calc = Calculator()
+
+    @Test fun add_returnsSum() = assertEquals(5, calc.add(2, 3))
+    @Test fun multiply_returnsProduct() = assertEquals(6, calc.multiply(2, 3))
 }
